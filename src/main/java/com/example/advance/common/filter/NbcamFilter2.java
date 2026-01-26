@@ -18,13 +18,13 @@ public class NbcamFilter2 extends OncePerRequestFilter {
             throws ServletException, IOException {
 
         // 요청이 들어올 때 실행되는 부분
-        System.out.println("NbcamFilter2로 들어감");
+        // System.out.println("NbcamFilter2로 들어감");
 
         filterChain.doFilter(request,response);
         // FilterChain 안에 들어있는 Filter를 실행시켜라
 
         // 요청이 나갈 때 실행되는 부분
-        System.out.println("NbcamFilter2로 나감");
+        // System.out.println("NbcamFilter2로 나감");
 
     }
 
